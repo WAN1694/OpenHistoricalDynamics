@@ -1,6 +1,6 @@
 # Open Historical Dynamics
 
-**山河之间** is the first playable prototype of **Open Historical Dynamics (OHD)**. It is a multi-scale historical simulation exploring social organization, information diffusion, individual agency, and emergent historical dynamics through grand strategy gameplay.
+It is the first playable prototype of **Open Historical Dynamics (OHD)**. It is a multi-scale historical simulation exploring social organization, information diffusion, individual agency, and emergent historical dynamics through grand strategy gameplay.
 
 > **Repository status:** Experimental prototype. Implementation status and verification requirements are documented below; no result should be interpreted as a completed game or a reproduced historical outcome.
 
