@@ -1,0 +1,137 @@
+/* enemy20.css */
+/* 178 敌军旗与时间悬停：仅新增 .en20-*，不改写既有 .fs20-* 旗阵 */
+.fs20 .en20-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: 100%;
+  pointer-events: none;
+}
+
+.fs20 .en20-col {
+  position: relative;
+  min-width: 0;
+  height: 100%;
+  pointer-events: none;
+}
+
+.fs20 .en20-cluster {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(var(--en20-cols, 1), var(--en20-fw, 19px));
+  grid-auto-rows: var(--en20-fh, 25px);
+  gap: var(--en20-gap, 1px);
+  place-items: center;
+  justify-content: center;
+  align-content: center;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.fs20 .en20-flag {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: var(--en20-fw, 19px);
+  height: var(--en20-fh, 25px);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #1e282b;
+  font: inherit;
+  line-height: 1;
+  cursor: help;
+  pointer-events: auto;
+  touch-action: manipulation;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: none;
+}
+
+.fs20 .en20-flag:hover,
+.fs20 .en20-flag:focus {
+  z-index: 4;
+  color: #11191c;
+}
+
+.fs20 .en20-flag:focus-visible {
+  outline: 2px solid #1e282b;
+  outline-offset: 1px;
+}
+
+.fs20 .en20-flag-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+  pointer-events: none;
+}
+
+.fs20 .en20-flag-art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: visible;
+}
+
+.fs20 .en20-flag:hover .en20-flag-art,
+.fs20 .en20-flag:focus .en20-flag-art {
+  filter: drop-shadow(0 0 2px rgba(30, 40, 43, .32));
+}
+
+/* 时间文字默认不出现；由脚本在悬停/聚焦时写入并显示，且浮在既有旗阵之上 */
+.fs20 .en20-tip {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 20;
+  max-width: calc(100% - 8px);
+  padding: 2px 6px;
+  border: 1px solid #1e282b;
+  border-radius: 2px;
+  background: rgba(250, 244, 223, .98);
+  color: #1e282b;
+  box-shadow: 0 1px 4px rgba(30, 40, 43, .24);
+  font: 600 11px/1.35 "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+  white-space: nowrap;
+  letter-spacing: 0;
+  text-align: center;
+  pointer-events: none;
+}
+
+.fs20 .en20-tip.is-on {
+  display: block;
+}
+
+#front19 .fs20 button.en20-flag {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #1e282b;
+  font: inherit;
+  line-height: 1;
+  box-shadow: none;
+}
+
+#front19 .fs20 button.en20-flag:hover,
+#front19 .fs20 button.en20-flag:focus {
+  background: transparent;
+  color: #11191c;
+}
+
+#front19 .fs20 .en20-flag-art svg {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}

@@ -1,0 +1,72 @@
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;margin:0;padding:0;max-width:none;background:#314f44}
+body{--ink:#193a33;--paper:#fff8df;--gold:#c7aa70;font:16px/1.65 "Microsoft YaHei",sans-serif;color:var(--ink)}
+#atlas{position:absolute;inset:0;margin:0}
+#atlas .atlas15{width:100%;height:100%;aspect-ratio:auto;min-height:0;border:0;border-radius:0}
+#atlas .atlas15-ctl{top:90px;right:20px}
+#atlas .atlas15-legend{bottom:94px;left:20px}
+#atlas .atlas-area text.name{font-size:10px}
+#atlas .atlas-area.here text.name{font-size:11px}
+#crest,#dock,#reply,#drawer,#turn,#tools{position:fixed;z-index:3}
+#crest,#dock,#turn,#tools{background:linear-gradient(105deg,#122f2dec,#20463ff5);color:#fff6d9;border:1px solid var(--gold);box-shadow:0 3px 13px #1c2e2444, inset 0 0 0 3px #152e2b,inset 0 0 0 4px #e1c88d47;border-radius:6px;display:flex;align-items:center;padding:9px 13px;gap:8px}
+#crest{top:16px;left:18px;gap:14px;height:66px}
+#crest strong{font:600 23px STSong,SimSun,serif;letter-spacing:.1em}
+#crest small,#tools small,#turn small{color:#e7d3a3}
+#crest i{font:24px STSong,SimSun,serif;display:grid;place-items:center;width:39px;height:39px;background:#9f4026;border:3px double #edd593;color:#fff2c0;transform:rotate(-4deg)}
+#turn{top:16px;right:18px;height:66px}
+#tools{left:18px;top:93px;gap:3px}
+#dock{left:50%;bottom:18px;transform:translateX(-50%);gap:0;max-width:97vw}
+#dock button,#tools button,#turn button{border:0;background:none;color:#fff3d8;white-space:nowrap}
+#dock button{border-radius:0;font:600 19px STSong,SimSun,serif;padding:9px 22px;border-right:1px solid #ddc89966;letter-spacing:.09em}
+#dock button:last-child{border:0}
+#dock button.on,#turn button.primary,#tools button.on,#dock button:hover,#tools button:hover,#turn button:hover{background:#ebd69e;color:#20372b}
+#drawer,dialog,#reply{color:#243b32;background:linear-gradient(110deg,#fbf2d8,#fffbef);border:4px double #856c45;border-radius:6px;box-shadow:0 6px 25px #132c2955}
+#drawer{top:92px;right:18px;width:min(454px,95vw);max-height:calc(100dvh - 196px);overflow:auto;scrollbar-width:thin;padding:0 16px 18px;z-index:5}
+#drawer>.bar{position:sticky;top:0;z-index:1;background:#f5ebcb;padding:9px 12px;margin:0 -16px 12px;border-bottom:1px solid #b99f71}
+#desk{border:none;padding:0;overflow:visible;max-height:none}
+#drawer article{margin:0;padding:0;border:0;background:none}
+#drawer h2{font-size:20px}#desk h2{display:none}
+#drawer details{margin-top:7px}
+#drawer summary{font-weight:bold;color:#714126}
+#drawer button,dialog button{background:#fff9e8;border-color:#b7a37b}
+#drawer button.primary{background:#25524a;color:white}
+#drawer button:hover,dialog button:hover{background:#edd9a6;color:#68321c}
+#reply{bottom:98px;left:18px;margin:0;width:min(470px,42vw);padding:12px 17px;max-height:25vh;overflow:auto;z-index:6}
+#reply:not(:empty){border-left:6px solid #a64e31}
+#reply:empty{display:none}
+#desk>small:first-child{display:block;margin-bottom:8px}
+#tools button{padding:5px 9px;font-size:14px}
+#note15{position:fixed;right:9px;bottom:2px;font-size:11px;background:#fff8ddaa;padding:0 5px;color:#344638;pointer-events:none}
+dialog{width:min(660px,94vw);max-height:82vh}
+#drawer [hidden],body [hidden]{display:none!important}
+
+#atlas .atlas-area .name{font-weight:600}
+#drawer #desk{max-height:none;overflow:visible}
+#reply button{margin-left:8px}
+#turn,#crest{font-size:17px}
+#drawer{width:clamp(380px,32vw,520px)}
+#drawer button{margin:3px}
+@media(max-height:800px){#crest,#turn{height:54px;top:10px}#tools,#atlas .atlas15-ctl,#drawer{top:76px}#dock{bottom:12px}#drawer{max-height:calc(100dvh - 170px)}}
+
+#drawer select{max-width:100%;padding:6px}
+#drawer .roster{width:100%;text-align:left;padding:9px 12px}
+#drawer h3{font:700 19px SimSun,serif;color:#643619;margin:16px 0 8px;border-bottom:1px solid #b89c6d;padding-bottom:6px}
+#drawer .brief{background:#ede3c7;border-left:4px solid #386455;padding:12px 14px;margin:14px 0}
+#drawer .brief p,#drawer p{margin:6px 0;font-size:15px}
+#drawer small.entry{display:block}
+#drawer small{color:#655134}
+#drawer .tag{display:inline-block;margin:4px;color:#264236}
+#drawer .entry{border-bottom:1px dotted #a79168;padding:6px 0}
+#drawer button:disabled{color:#715739}
+#atlas .atlas-area{cursor:pointer}
+#atlas .atlas-area:hover text.name{fill:#ac2e17!important}
+
+#dock button{padding:9px 16px}#turn{gap:3px}#clock{white-space:nowrap}
+#part17{background:#f1dfa9!important;color:#163d33!important}
+#drawer .member{display:flex;gap:9px;align-items:center;padding:7px 4px;border-bottom:1px solid #d7c8a6}
+.member input{accent-color:#8b3425;width:16px;height:16px}
+#drawer .member:hover{background:#eddfbd}#drawer .member small{margin-left:auto}
+#drawer .memo{background:#ede1bf;padding:10px;border-left:4px solid #9c4027}
+.track17{cursor:pointer}#drawer select{margin:4px 2px}#drawer .ledger{display:block;padding:6px 0;color:#73371e}
+
+.roll{display:grid;gap:5px;margin:12px 0}.roll label,.ledger{display:block;background:#f6eed9;color:#392e1c;border-left:3px solid #ad803a;padding:8px;margin:5px 0}.roll input{width:auto;margin-right:10px;accent-color:#934129}.ledger p{margin:4px 0}#drawer select{max-width:100%}#meeting button,#post17 button{margin:3px}

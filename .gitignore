@@ -37,3 +37,12 @@ test-results/
 tmp/
 results/raw/
 *.trace
+
+# Project simulation harness output
+*.err
+*.bin
+playwright*/
+.dispatch/
+cap*.log
+relay*.log
+diag-*.json

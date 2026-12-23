@@ -1,0 +1,16 @@
+
+#ghost18{display:none}
+#rail18{position:fixed;left:19px;top:159px;z-index:3;display:grid;gap:4px;padding:7px;background:#153832f2;border:1px solid #d8b678;box-shadow:inset 0 0 0 3px #16322e,inset 0 0 0 4px #88744e,0 3px 9px #30281343;border-radius:5px}
+#rail18 button{position:relative;display:flex;align-items:center;gap:8px;color:#ffebc4;background:none;border:none;padding:7px 11px 7px 6px;font:16px SimSun,serif}
+#rail18 i{display:grid;place-items:center;width:26px;height:26px;border:1px solid #d7bd85;transform:rotate(-5deg);font:18px SimSun,serif;border-radius:3px}
+#rail18 b{position:absolute;right:-12px;top:-3px;padding:2px 5px;background:#ad3724;color:white;font:12px Arial;border:1px solid #eac497;border-radius:5px}
+#rail18 button:hover,#rail18 .picked{background:#43665a}
+.folio,.record18{border-top:1px solid #cab686;padding:9px 2px;margin-top:6px}
+#mail18 .folio>button:first-child{background:none;text-align:left;display:grid;width:100%;border:0;padding:4px;box-shadow:none;color:#253831;white-space:normal}
+#mail18 .fresh small:first-child:before{content:'● ';color:#b33220}
+#mail18 .folio>button:hover{background:#f5e2ba}
+.record18 small,.folio small{color:#86623a}
+#review18 .row{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+#review18 select{width:auto;max-width:100%}
+#review18{border-bottom:2px solid #aa8752;padding-bottom:12px}
+#review18 summary{cursor:pointer;padding:7px 0;color:#853922}

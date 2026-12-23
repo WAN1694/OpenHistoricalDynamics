@@ -1,0 +1,40 @@
+#area, #actions { box-sizing: border-box; width: 100%; max-width: 100%; padding: 12px; font: 14px/1.5 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; overflow-wrap: break-word; }
+#area *, #actions * { box-sizing: border-box; }
+#area { background: #173f35; color: #f2e8d5; border-radius: 6px; }
+#actions { background: #faf6ec; color: #173f35; border-radius: 6px; margin-top: 8px; }
+#area h2, #area h3, #actions h3, #actions p { margin: 0; }
+#area h2 { font-size: 18px; line-height: 1.3; }
+#area h3, #actions h3 { font-size: 13px; font-weight: 600; padding-left: 7px; border-left: 3px solid #b23a2f; line-height: 1.3; }
+#area .e14-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 10px; }
+#area .e14-me { font-size: 12px; opacity: .85; }
+#area .e14-sec, #actions .e14-sec { margin-top: 12px; }
+#actions .e14-sec:first-child { margin-top: 0; }
+#area .e14-body, #actions .e14-body { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; margin-top: 6px; }
+#area .e14-line, #actions .e14-sub { flex: 1 1 100%; min-width: 0; font-size: 13px; }
+#actions .e14-sub { opacity: .78; }
+#area .e14-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; }
+#area button, #actions button { min-width: 0; min-height: 34px; padding: 6px 10px; border: 1px solid; border-radius: 5px; background: transparent; color: inherit; font: inherit; line-height: 1.35; text-align: left; white-space: normal; overflow-wrap: anywhere; cursor: pointer; }
+#area button { border-color: rgba(242, 232, 213, .32); }
+#actions button { border-color: rgba(23, 63, 53, .28); background: #fffdf7; }
+#area button:hover, #actions button:hover { border-color: #b23a2f; }
+#area button:focus-visible, #actions button:focus-visible { outline: 2px solid #b23a2f; outline-offset: 1px; }
+#area button.on, #actions button.on { background: #b23a2f; border-color: #b23a2f; color: #fff8ec; }
+#area .e14-person { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+#area .e14-person small { font-size: 11px; opacity: .8; overflow-wrap: anywhere; }
+#actions .e14-chips, #actions .e14-btns { display: flex; flex: 1 1 100%; flex-wrap: wrap; gap: 6px; min-width: 0; }
+#actions .e14-chip { min-height: 28px; padding: 3px 11px; font-size: 12px; border-radius: 999px; }
+
+#area{text-align:left}
+#area .e14-head{margin:0}
+#area .e14-person small{color:inherit;font-size:12px}
+#area .e14-line{flex:0 1 auto}
+#actions .e14-sec h3{font-size:15px} #actions .e14-body{gap:5px} #actions .e14-sec{margin-top:10px} #actions .e14-btns{flex-direction:column;flex-wrap:nowrap} #actions .e14-btns button{flex-shrink:0;width:100%} #nameSearch{font:inherit;padding:6px 10px;border:1px solid #b5b29d;background:#fffef9;color:inherit;max-width:100%}
+#actions .e14-btns{max-height:220px;overflow:auto}
+#actions .e14-sec:has(.e14-body:empty){display:none}
+#area .e14-people{grid-template-columns:repeat(auto-fit,minmax(min(109px,100%),1fr))}
+
+#area .e14-others summary,#area .e14-muted{color:#f0d79e}
+#area .e14-others{margin-top:6px}
+#area .e14-muted{grid-column:1/-1}
+#area .e14-people button{max-width:200px}
+#actions .e14-sec:has(.e14-body:empty){display:none}

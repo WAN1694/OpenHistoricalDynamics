@@ -1,0 +1,82 @@
+/* 170 替换 160 候选 CSS；仅 .desk20 外壳/调遣栏；.fs20 内部样式由 169 提供 */
+#front19.desk20-host[open]{display:flex;flex-direction:column;padding:0;overflow:hidden}
+#front19.desk20-host>.desk20{flex:1 1 auto;min-height:0;min-width:0;display:flex;flex-direction:column;position:relative;overflow:hidden;background:#faf4df;color:#243e35;font:14px/1.45 "Microsoft YaHei",sans-serif}
+
+/* 顶部 */
+#front19 .desk20-top{flex:0 0 auto;display:flex;align-items:center;gap:8px;min-width:0;padding:6px 10px;background:#173f39;color:#fff3d9;border-bottom:2px solid #bf9c5b}
+#front19 .desk20-title{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 18px/1.3 STSong,SimSun,serif;letter-spacing:.04em}
+#front19 .desk20-battle{flex:1 1 auto;min-width:0;max-width:340px;margin:0;padding:4px 6px;font:600 15px/1.3 STSong,SimSun,serif;color:#1d3a32;background:#fff7df;border:1px solid #bf9c5b}
+#front19 .desk20-time{flex:0 0 auto;white-space:nowrap;font-size:13px;color:#f1dfb5}
+#front19 .desk20-top .desk20-btn{flex:0 0 auto;white-space:nowrap;margin:0}
+
+/* 通用控件 */
+#front19 .desk20 .desk20-btn{font:12px/1.25 "Microsoft YaHei",sans-serif;padding:3px 7px;margin:0;color:#243e35;background:#fffaf0;border:1px solid #bda87c;border-radius:3px;cursor:pointer}
+#front19 .desk20 .desk20-btn:hover:not(:disabled){background:#f3e4bc;outline:1px solid #b4502b}
+#front19 .desk20 .desk20-btn:focus-visible{outline:2px solid #b4502b;outline-offset:1px}
+#front19 .desk20 .desk20-btn:disabled{opacity:.5;cursor:not-allowed}
+#front19 .desk20 .desk20-btn.on,#front19 .desk20 .desk20-btn[aria-pressed="true"]{background:#f0d79c;border-color:#8d5a2a;box-shadow:inset 0 0 0 1px #b4502b}
+
+/* 场景挂载 */
+#front19 .desk20-stage{flex:1 1 auto;min-height:150px;min-width:0;position:relative;overflow:hidden;display:flex;background:#efe6cc}
+#front19 .desk20-stage>.fs20{flex:1 1 auto;min-width:0;min-height:0;width:100%;height:100%}
+#front19 .desk20-missing{margin:auto;padding:12px 16px;max-width:60ch;color:#7a3b22;background:#fff3df;border:1px dashed #b4502b;text-align:center}
+#front19 .desk20-empty{margin:24px;padding:14px;color:#6a4a2a}
+
+/* 底部调遣栏 */
+#front19 .desk20-dock{flex:0 0 auto;display:flex;flex-direction:column;min-height:0;max-height:44vh;border-top:2px solid #bf9c5b;background:#f6edd4}
+#front19 .desk20-dockhead{flex:0 0 auto;display:flex;flex-direction:column;gap:4px;min-width:0;padding:5px 8px 4px;background:#eef2df;border-bottom:1px solid #b29763}
+#front19 .desk20-tools,#front19 .desk20-unitbar{display:flex;flex-wrap:wrap;align-items:center;gap:4px;min-width:0}
+#front19 .desk20-hint{font-size:11px;line-height:1.3;color:#8a4b2a}
+#front19 .desk20-flash{display:block;margin:0;font:700 12px/1.3 "Microsoft YaHei",sans-serif;color:#96381e}
+#front19 .desk20-flash:empty{display:none}
+#front19 .desk20-dockbody{flex:1 1 auto;min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;padding:4px 6px 6px;scrollbar-width:thin}
+#front19 .desk20-emptybody{margin:4px;font-size:12px;color:#6a5a3a}
+
+/* 部曲与名单 */
+#front19 .desk20-unit{min-width:0;margin:0 0 5px;padding:4px 6px;border:1px solid #c9b384;border-radius:4px;background:#fffaf0}
+#front19 .desk20-unithead{display:flex;flex-wrap:wrap;align-items:center;gap:5px;min-width:0}
+#front19 .desk20-unithead strong{font-size:13px;color:#234a33}
+#front19 .desk20-unithead small{font-size:11px;color:#6a5a3a}
+#front19 .desk20-pending{margin:2px 0;font-size:11px;color:#8a4b2a;overflow-wrap:anywhere}
+#front19 .desk20-unitacts{display:flex;flex-wrap:wrap;align-items:center;gap:3px;margin:3px 0;min-width:0}
+#front19 .desk20-selinfo{margin-right:2px;font-size:11px;color:#5d4a2a}
+#front19 .desk20-flags{display:flex;flex-wrap:wrap;gap:3px;max-height:96px;overflow-y:auto;overflow-x:hidden;padding:2px;border-top:1px dashed #d2bf97;scrollbar-width:thin}
+#front19 .desk20-flag{display:flex;align-items:center;gap:1px;min-width:0;max-width:100%;padding:1px 2px;border:1px solid #ddcba4;border-radius:3px;background:#fffdf5}
+#front19 .desk20-flag.on{border-color:#b4502b;background:#ffe9b8;box-shadow:0 0 0 1px #b4502b inset}
+#front19 .desk20 .desk20-flagbtn{display:inline-flex;align-items:center;gap:3px;min-width:0;max-width:230px;margin:0;padding:1px 3px;border:0;border-radius:0;background:transparent;color:#3c3323;text-align:left;cursor:pointer}
+#front19 .desk20 .desk20-flagbtn:hover:not(:disabled){background:transparent;outline:1px solid #b4502b}
+#front19 .desk20 .desk20-flagbtn:disabled{cursor:not-allowed}
+#front19 .desk20 .desk20-flagbtn:focus-visible{outline:2px solid #b4502b;outline-offset:1px}
+#front19 .desk20-flag-art{flex:0 0 auto;display:inline-block}
+#front19 .desk20-flag-art svg{width:22px;height:28px;margin:0;overflow:visible}
+#front19 .desk20-flagtxt{font-size:11px;line-height:1.2;color:#3c3323;overflow-wrap:anywhere}
+#front19 .desk20-flag.sent .desk20-flagbtn,#front19 .desk20-flag.sent .desk20-flag-art{opacity:.5}
+#front19 .desk20 .desk20-flag .desk20-btn{font-size:10px;line-height:1.15;padding:1px 4px}
+#front19 .desk20-wait{font-size:10px;color:#8a4b2a;white-space:nowrap}
+#front19 .desk20-detail{margin:4px 0 2px;padding:5px 7px;border:1px solid #b29763;background:#fff3df;font-size:11px}
+#front19 .desk20-dl{display:grid;grid-template-columns:auto 1fr;gap:1px 8px;margin-bottom:3px}
+#front19 .desk20-dt{color:#7a5b33}
+#front19 .desk20-dd{color:#2c3a2a;overflow-wrap:anywhere}
+
+/* 收信按需浮层 */
+#front19 .desk20-mail{position:absolute;z-index:12;top:48px;right:10px;width:min(430px,calc(100% - 20px));max-height:calc(100% - 70px);overflow:auto;padding:6px 10px;background:#fffaf0;border:2px solid #b29763;box-shadow:0 4px 16px #34200e55;font-size:13px;scrollbar-width:thin}
+#front19 .desk20-mailhead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#front19 .desk20-mailhead strong{font-size:15px;color:#5a321e}
+#front19 .desk20-mailitem{border-top:1px solid #e2d3b1;padding:4px 0}
+#front19 .desk20-mailitem.fresh{padding-left:5px;background:#fff3cf}
+#front19 .desk20-mailitem.stale small{color:#a8481f;font-weight:bold}
+#front19 .desk20-mailitem p{margin:2px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* 结束态与按需展开的本阵所闻 */
+#front19 .desk20-end{flex:1 1 auto;min-height:0;overflow:auto;padding:10px 14px;background:#faf4df}
+#front19 .desk20-end h3{margin:4px 0 8px;color:#3b2a18}
+#front19 .desk20-end p{margin:4px 0;white-space:pre-wrap}
+#front19 .desk20-known{font-size:11px;color:#5d4a2a;margin:2px 0}
+#front19 .desk20-known summary{cursor:pointer;font-weight:bold}
+#front19 .desk20-log{max-height:120px;overflow:auto;margin:2px 0 0;padding:4px;white-space:pre-wrap;overflow-wrap:anywhere;background:#fffaf0;border:1px solid #d8c69d;font-size:11px;line-height:1.35}
+#front19 .desk20-end .desk20-log{max-height:40vh;font-size:12px}
+
+@media (max-width:900px){
+  #front19 .desk20-top{flex-wrap:wrap}
+  #front19 .desk20-title,#front19 .desk20-battle{flex:1 1 100%}
+}

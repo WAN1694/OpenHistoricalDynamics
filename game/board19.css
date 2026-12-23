@@ -1,0 +1,30 @@
+#open19{position:fixed;z-index:400;right:16px;bottom:76px;color:#fff5d8;background:#19483f;border:2px solid #bf9c5b;box-shadow:0 3px 12px #34200e40}#open19.hot{background:#a83c26}
+#front19{width:94vw;max-width:1480px;height:88vh;max-height:94vh;background:#faf4df;color:#243e35;border:3px double #886337;padding:0 20px 18px;font-size:15px}
+#front19::backdrop{background:#152c27a8}#front19 header{display:flex;align-items:center;gap:10px;position:sticky;top:0;background:#173f39;color:#fff3d9;padding:12px;margin:0 -20px 14px;z-index:3}
+#front19 header strong{margin-right:auto;font:22px serif}#front19 button,#front19 select{padding:5px 10px;color:#244239;background:#fffaf0;margin:2px}
+#front19 button:hover,#front19 .selected{outline:2px solid #b4502b;background:#ffe5ac}#front19 button:disabled{opacity:.58}
+#front19 section{background:#fffbee;border-top:2px solid #b29763;padding:10px;margin:9px 0}
+#front19 .axis{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:10px;align-items:stretch}
+#front19 .axis section{min-height:115px;text-align:center;background:#e9e6cc}
+#front19 .wall{display:inline-block;padding:6px;white-space:pre-line;color:#573823;border-bottom:4px solid #ab8a55}
+#front19 .ruin{opacity:.55;border-bottom-style:dashed}
+#front19 .flag{padding:2px 5px;font-size:12px;line-height:1.4;white-space:pre-line;min-width:62px}
+#front19 svg{display:block;margin:auto;width:46px;height:52px;overflow:visible}
+.b19-pole,.b19-ground,.b19-roll{stroke:#483622;stroke-width:3}.b19-cloth{fill:#ad402a}.side-D .b19-cloth{fill:#315a70}.b19-crest{fill:#f8d681}
+#front19 pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:38vh;overflow:auto;font-size:14px}
+#front19 output{display:block;color:#96381e;font-weight:bold}#front19 h3{margin:6px 0}
+#front19 .taskrow{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:4px;border-top:1px solid #b2976377;padding:5px}
+#front19 .sflags{display:flex;flex-wrap:wrap;gap:2px}#front19 .sflags:last-child{justify-content:flex-end}
+#front19 .taskrow svg{width:22px;height:26px;margin:0}
+#front19 .wall svg{height:44px;fill:none;stroke:#573823;stroke-width:2}
+#front19 .wall.hurt svg{stroke:#a8641e}#front19 .wall.ruin svg{stroke-dasharray:3 3}
+#front19 .night{background:#fff7d6;border-left:4px solid #b4502b;padding:8px 10px;margin:8px 0;line-height:1.7}
+#front19 .axis{grid-template-columns:1fr minmax(460px,2.3fr) 1fr}
+.field19{position:relative;height:300px;background:radial-gradient(ellipse,#faf1d6,#e9e6cc);isolation:isolate}
+.site19{position:absolute;transform:translate(-50%,-50%);display:grid;grid-template-columns:60px 58px 60px;align-items:center}
+.flank19{display:flex;align-items:center;justify-content:center;font-size:12px}
+#front19 .flank19 svg{width:21px;height:32px}
+.mark19{position:relative;font-weight:bold;white-space:nowrap}
+#front19 .mark19 svg{width:46px;height:42px}
+.clash19{position:absolute;top:-9px;right:-4px}
+#front19 .clash19 svg{width:25px;height:25px}

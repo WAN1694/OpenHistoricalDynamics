@@ -19,17 +19,31 @@ The project aims to examine how people, households, organizations, and polities 
 
 ## Current scope
 
-This repository is in an experimental setup stage. The downloadable implementation, test entry points, and runtime evidence should be recorded separately as they become available.
+The first import ships a runnable desktop prototype and its verification harnesses under [`game/`](game/). Strategic-layer and battlefield experiments are recorded under [`docs/`](docs/).
 
-- **Verified:** only features that have repeatable commands and recorded results belong here.
-- **Implemented, not formally verified:** require a direct description and a validation checklist.
-- **Design hypotheses:** remain explicitly testable ideas, not assumptions presented as fact.
+- **Verified (repeatable commands below):** hourly battlefield progression, base-camp relocation, ordinary-flag night return, village raiding, and save/load parity.
+- **Implemented, not formally verified:** BOT-driven base-camp relocation, rescue behind enemy lines, and part of the intelligence concealment still need dedicated tests.
+- **Design hypotheses:** kept in [`docs/theory/`](docs/theory/) and marked as proposals, not facts.
+
+## Run the prototype
+
+Open `game/index.html` in a browser (Edge or Chromium tested; no build step or local server required).
+
+## Reproduce the experiments
+
+```sh
+cd game
+node tasks22.cjs     # battlefield tasks: advance / recall / search / raid / night return
+node parity22.cjs    # same-seed, same-input parity across nine concurrent battles
+python ui22.py       # Edge UI walkthrough; requires Python 3 + Playwright + Edge
+                     # regenerates noon22.png and dawn22.png
+```
+
+Seed 17 is used only for reproduction and is not part of the normal opening.
 
 ## Validation policy
 
 Experiments must be reproducible and must not prewrite victory or defeat. Historical events can test simulation capability, but tests must not alter initial conditions merely to reproduce known outcomes.
-
-Until imported runtime files are supplied and reviewed, no desktop launch or experiment command is claimed to work.
 
 ## License and contributions
 
