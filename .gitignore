@@ -1,0 +1,39 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and runtime output
+build/
+dist/
+out/
+coverage/
+*.log
+
+# Local secrets and private configuration
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# Local browser and test output
+playwright-report/
+test-results/
+
+# Temporary captures and large simulation data
+.tmp/
+tmp/
+results/raw/
+*.trace
