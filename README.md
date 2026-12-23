@@ -42,7 +42,3 @@ Contributions are governed by [`CONTRIBUTING.md`](CONTRIBUTING.md).
 ## Topics
 
 `historical-simulation` · `agent-based-modeling` · `computational-social-science` · `multi-agent-systems` · `information-diffusion` · `emergent-behavior` · `grand-strategy` · `social-simulation`
-
-## 中文版
-
-请参阅 [`README.zh-CN.md`](README.zh-CN.md)。
