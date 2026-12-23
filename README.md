@@ -19,7 +19,7 @@ The project aims to examine how people, households, organizations, and polities 
 
 ## Current scope
 
-The first import ships a runnable desktop prototype and its verification harnesses under [`game/`](game/). Strategic-layer and battlefield experiments are recorded under [`docs/`](docs/).
+The first import ships a runnable desktop prototype and its verification harnesses under [`game/`](game/). Design principles are under [`docs/theory/`](docs/theory/). Strategic-layer and battlefield experiment results are not published yet; they will be added only once reproducible and conclusive.
 
 - **Verified (repeatable commands below):** hourly battlefield progression, base-camp relocation, ordinary-flag night return, village raiding, and save/load parity.
 - **Implemented, not formally verified:** BOT-driven base-camp relocation, rescue behind enemy lines, and part of the intelligence concealment still need dedicated tests.
